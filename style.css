@@ -1,0 +1,144 @@
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+body{
+  background-color:linen;
+  font-family: "Young Serif", serif;
+  
+}
+
+img {
+  width:100%;
+  border-radius: 10px;
+  margin-bottom: 2px;
+}
+.contenedor{
+  width: 700px;
+  background-color:hsl(0, 0%, 100%);
+  margin: 100px auto;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+.title1{
+  margin:18px auto;
+  font-size: 35px;
+  color: hsl(24, 5%, 18%)
+  
+}
+.title{
+  color: #9b4f3a;
+      font-weight: 700;
+      margin: 14px 0 8px;
+      font-size: 18px;
+}
+
+h2{
+  color:hsl(332, 51%, 32%);
+  font-size: 18px;    
+}
+.subtitle{
+      font-size: 13px;
+      color: hsl(24, 5%, 18%);
+      line-height:1.45;
+      margin:25px 0 15px;
+      font-family: "Outfit", sans-serif;
+    }
+.preparation{
+  background-color:#f9e6eb;
+  padding: 20px;
+  border-radius: 10px;
+  font-family: "Outfit", sans-serif;
+  margin:25px 0 15px;
+  color:hsl(24, 5%, 18%) ;
+}
+
+.preparation ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.ingredients{
+      font-size: 13px;
+      color: hsl(24, 5%, 18%);
+      line-height:1.45;
+      margin-bottom: 14px;
+      font-family: "Outfit", sans-serif;
+    }
+.ingredients ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+.instructions{
+      font-size: 13px;
+      color: hsl(24, 5%, 18%);
+      line-height:1.45;
+      margin-bottom: 14px;
+      font-family: "Outfit", sans-serif;
+    }
+.instructions ol {
+  padding-left: 20px;
+  margin: 0;
+}
+
+ol ::marker {
+  color: #4a2f23; /* solo cambia el color de los números */
+}
+li::marker {
+  color: #4a2f23; /* solo cambia el color de los números */
+}
+
+.nutrition{
+      font-size: 13px;
+      color: hsl(24, 5%, 18%);
+      line-height:1.45;
+      margin-bottom: 14px;
+      font-family: "Outfit", sans-serif;
+    }
+.calorias{
+  color: #9b4f3a;
+      font-weight: 700;
+      margin:auto 100;
+      font-size: 128 px;
+      justify-content:space-between;
+      padding: 10px 100px;
+}
+.cal{
+      color: hsl(24, 5%, 18%);
+      font-weight: 400;
+      margin:auto 100;
+      font-size: 128 px;
+      justify-content: space-between;
+      padding: 10px 40px;
+}
+
+/* Contenedor que simula la tabla usando Grid */
+.nutrition-details {
+    display: grid;
+    gap: 10px 20px; /* Espacio entre filas y columnas */
+    padding: 10px 0;
+}
+
+
+/* Estilo para cada fila de información nutricional */
+.nutrition-item {
+    display: flex;
+    justify-content:space-between; /* Alinea el texto a los extremos */
+    padding-bottom: 5px;
+    border-bottom: 1px solid #dcd7d2; /* La línea de separación */
+    
+}
+/* Elimina el borde de la última fila */
+.nutrition-item.last-item {
+    border-bottom: none;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e4d8d3;
+  margin: 0;
+}
